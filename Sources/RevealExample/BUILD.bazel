@@ -16,6 +16,7 @@ ios_unit_test(
     name = "RevealExampleTests",
     bundle_id = "com.example.reveal.tests",
     minimum_os_version = "18.0",
+    tags = ["exclusive"],
     target_compatible_with = select({
         "//:apple_build_tests_enabled": [],
         "//conditions:default": ["@platforms//:incompatible"],
