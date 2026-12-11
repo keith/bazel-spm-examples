@@ -34,7 +34,7 @@ build --features=-swift.use_global_module_cache --host_features=-swift.use_globa
 build:explicit-modules --features=swift.use_c_modules --features=swift.emit_c_module --features=swift.use_explicit_swift_module_map
 build:explicit-modules --host_features=swift.use_c_modules --host_features=swift.emit_c_module --host_features=swift.use_explicit_swift_module_map
 
-# --remote_header=x-buildbuddy-api-key=<BUILDBUDDY_API_KEY secret>.
+# --remote_header and --bes_header both use the BUILDBUDDY_API_KEY secret.
 build:buildbuddy --bes_results_url=https://app.buildbuddy.io/invocation/
 build:buildbuddy --bes_backend=grpcs://remote.buildbuddy.io
 build:buildbuddy --remote_cache=grpcs://remote.buildbuddy.io
