@@ -40,5 +40,9 @@ build:buildbuddy --bes_backend=grpcs://remote.buildbuddy.io
 build:buildbuddy --remote_cache=grpcs://remote.buildbuddy.io
 build:buildbuddy --remote_timeout=3600
 build:buildbuddy --build_metadata=ROLE=CI
+build:buildbuddy --build_metadata=VISIBILITY=PUBLIC
+build:buildbuddy --remote_cache_compression
+build:buildbuddy --experimental_remote_downloader=grpcs://remote.buildbuddy.io
+build:buildbuddy --experimental_remote_downloader_local_fallback
 
 try-import %workspace%/user.bazelrc
